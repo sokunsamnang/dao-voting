@@ -1,0 +1,219 @@
+/* Election-specific styles - Modern & Minimal */
+.election-app {
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.election-header {
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.election-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+}
+
+.election-connect-button {
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.election-connect-button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+}
+
+.election-account-button {
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  transition: all 0.2s ease;
+}
+
+.election-account-button:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+/* Candidate Cards - Modern Style */
+.candidate-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.candidate-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-hover);
+}
+
+.party-republican {
+  --party-color: var(--danger-color);
+  --party-bg: #fef2f2;
+  --party-border: #fecaca;
+}
+
+.party-democrat {
+  --party-color: var(--primary-color);
+  --party-bg: #eff6ff;
+  --party-border: #bfdbfe;
+}
+
+.party-independent {
+  --party-color: var(--secondary-color);
+  --party-bg: #f0fdf4;
+  --party-border: #bbf7d0;
+}
+
+.candidate-vote-button {
+  background: var(--party-color);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.875rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.candidate-vote-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.candidate-vote-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.vote-cast-indicator {
+  background: var(--party-color);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.875rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Party Colors for Vote Bars */
+.vote-bar-republican .vote-bar-fill {
+  background: var(--danger-color);
+}
+
+.vote-bar-democrat .vote-bar-fill {
+  background: var(--primary-color);
+}
+
+.vote-bar-independent .vote-bar-fill {
+  background: var(--secondary-color);
+}
+
+/* Election Status Indicators */
+.election-status-active {
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.election-status-ended {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+/* State Selection */
+.state-selector {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.state-selector h3 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.state-selector select {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+.state-selector select:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Hero Section for Election */
+.election-hero {
+  background: var(--surface);
+  color: var(--text-primary);
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.election-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+/* Responsive Design for Election */
+@media (max-width: 768px) {
+  .election-logo {
+    font-size: 1.25rem;
+  }
+  
+  .candidate-card {
+    padding: 1.25rem;
+  }
+  
+  .election-hero {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .election-logo {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
